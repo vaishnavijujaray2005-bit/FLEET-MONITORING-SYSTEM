@@ -86,10 +86,8 @@ This collaborative approach helped improve usability and create a more practical
 * Fleet overview dashboard
 * Live vehicle monitoring
 * Driver performance tracking
-* Maintenance scheduling
 * Alerts and notifications
 * Vehicle history
-* Fuel usage insights
 * Trip analytics
 * Reports and statistics
 * User profile and settings
@@ -137,8 +135,11 @@ Working on this project strengthened my understanding of designing enterprise da
 ## Preview
 <img width="468" height="262" alt="Screenshot 2026-06-21 223300" src="https://github.com/user-attachments/assets/519a26fd-2fec-4a86-875b-f54e912e06a4" />
 
+<img width="579" height="264" alt="Screenshot 2026-06-21 222927" src="https://github.com/user-attachments/assets/cac7e433-ed1d-450d-a0bc-e5d48e353dcd" />
+<img width="452" height="280" alt="Screenshot 2026-06-28 171339" src="https://github.com/user-attachments/assets/5a4ffdea-71c4-497a-96ac-c18640587198" />
+<img width="607" height="267" alt="Screenshot 2026-06-28 171425" src="https://github.com/user-attachments/assets/70d0cd74-669a-4cdd-ba03-e20c573ce518" />
+<img width="470" height="277" alt="Screenshot 2026-06-28 171357" src="https://github.com/user-attachments/assets/2f1a2631-1d92-4e6e-b32b-a99168b2fe83" />
 
----
 
 
 
