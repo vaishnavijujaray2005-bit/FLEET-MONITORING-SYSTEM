@@ -140,7 +140,7 @@ Working on this project strengthened my understanding of designing enterprise da
 <img width="607" height="267" alt="Screenshot 2026-06-28 171425" src="https://github.com/user-attachments/assets/70d0cd74-669a-4cdd-ba03-e20c573ce518" />
 <img width="470" height="277" alt="Screenshot 2026-06-28 171357" src="https://github.com/user-attachments/assets/2f1a2631-1d92-4e6e-b32b-a99168b2fe83" />
 
-
-
+##Notion Link
+https://www.notion.so/Fleet-Monitoring-System-38e8ece11cb680b1a5c4caa1778f1208?source=copy_link
 
 ---
